@@ -218,3 +218,308 @@ E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
 Everything up-to-date
 
 E:\FNBatch-27 Entri\HTML Day -17gitcommd>
+
+
+
+
+
+checkout :
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git init
+Reinitialized existing Git repository in E:/FNBatch-27 Entri/HTML Day -17gitcommd/.git/
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git add .
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   index.html
+        new file:   style.css
+
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git add .
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git commit -m"2 files add"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'LENOVO@DESKTOP-4MOGQBB.(none)')
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git add .
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   index.html
+        new file:   style.css
+
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git add .
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git commit -m"2 files added"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'LENOVO@DESKTOP-4MOGQBB.(none)')
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>Kalaiyarasi
+'Kalaiyarasi' is not recognized as an internal or external command,
+operable program or batch file.
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>Kalai
+'Kalai' is not recognized as an internal or external command,
+operable program or batch file.
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>rechal673@gmail.com
+'rechal673@gmail.com' is not recognized as an internal or external command,
+operable program or batch file.
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git config --global user.name "Your Name"
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git config --glabal user.name "Kalaiyarasi"
+error: unknown option `glabal'
+usage: git config list [<file-option>] [<display-option>] [--includes]
+   or: git config get [<file-option>] [<display-option>] [--includes] [--all] [--regexp] [--value=<pattern>] [--fixed-value] [--default=<default>] [--url=<url>] <name>
+   or: git config set [<file-option>] [--type=<type>] [--all] [--value=<pattern>] [--fixed-value] <name> <value>
+   or: git config unset [<file-option>] [--all] [--value=<pattern>] [--fixed-value] <name>
+   or: git config rename-section [<file-option>] <old-name> <new-name>
+   or: git config remove-section [<file-option>] <name>
+   or: git config edit [<file-option>]
+   or: git config [<file-option>] --get-colorbool <name> [<stdout-is-tty>]
+
+Config file location
+    --[no-]global         use global config file
+    --[no-]system         use system config file
+    --[no-]local          use repository config file
+    --[no-]worktree       use per-worktree config file
+    -f, --[no-]file <file>
+                          use given config file
+    --[no-]blob <blob-id> read config from given blob object
+
+Action
+    --get                 get value: name [<value-pattern>]
+    --get-all             get all values: key [<value-pattern>]
+    --get-regexp          get values for regexp: name-regex [<value-pattern>]
+    --get-urlmatch        get value specific for the URL: section[.var] URL
+    --replace-all         replace all matching variables: name value [<value-pattern>]
+    --add                 add a new variable: name value
+    --unset               remove a variable: name [<value-pattern>]
+    --unset-all           remove all matches: name [<value-pattern>]
+    --rename-section      rename section: old-name new-name
+    --remove-section      remove a section: name
+    -l, --list            list all
+    -e, --edit            open an editor
+    --get-color           find the color configured: slot [<default>]
+    --get-colorbool       find the color setting: slot [<stdout-is-tty>]
+
+Display options
+    -z, --[no-]null       terminate values with NUL byte
+    --[no-]name-only      show variable names only
+    --[no-]show-origin    show origin of config (file, standard input, blob, command line)
+    --[no-]show-scope     show scope of config (worktree, local, global, system, command)
+    --[no-]show-names     show config keys in addition to their values
+
+Type
+    -t, --[no-]type <type>
+                          value is given this type
+    --bool                value is "true" or "false"
+    --int                 value is decimal number
+    --bool-or-int         value is --bool or --int
+    --bool-or-str         value is --bool or string
+    --path                value is a path (file or directory name)
+    --expiry-date         value is an expiry date
+
+Other
+    --[no-]default <value>
+                          with --get, use default value when missing entry
+    --[no-]comment <value>
+                          human-readable comment string (# will be prepended as needed)
+    --[no-]fixed-value    use string equality when comparing values to value pattern
+    --[no-]includes       respect include directives on lookup
+
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git config --global user.name "rechal"
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git config --global user.email "rechal673@gmail.com"
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+error: src refspec main does not match any
+error: failed to push some refs to 'orgin'
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   index.html
+        new file:   style.css
+
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git add .
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git commit  -m"2 files added "
+[master (root-commit) ba1c320] 2 files added
+ 2 files changed, 60 insertions(+)
+ create mode 100644 index.html
+ create mode 100644 style.css
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push
+fatal: No configured push destination.
+Either specify the URL from the command-line or configure a remote repository using
+
+    git remote add <name> <url>
+
+and then push using the remote name
+
+    git push <name>
+
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin https://github.com/kalaipandi/FNB-B-27-GitCommands.git
+fatal: invalid refspec 'https://github.com/kalaipandi/FNB-B-27-GitCommands.git'
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git remote add orgin https://github.com/kalaipandi/FNB-B-27-GitCommands.git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git branch
+* master
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git branch -M main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git branch
+* main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git status
+On branch main
+nothing to commit, working tree clean
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+info: please complete authentication in your browser...
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 838 bytes | 419.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/kalaipandi/FNB-B-27-GitCommands.git
+ * [new branch]      main -> main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+Everything up-to-date
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        noted
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git add .
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git commit -m"1files add"
+[main cb8e15e] 1files add
+ 1 file changed, 220 insertions(+)
+ create mode 100644 noted
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git push orgin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 2.37 KiB | 808.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/kalaipandi/FNB-B-27-GitCommands.git
+   ba1c320..cb8e15e  main -> main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git branch -a
+* main
+  remotes/orgin/main
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout new-git-branch
+error: pathspec 'new-git-branch' did not match any file(s) known to git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout newgitbranch
+error: pathspec 'newgitbranch' did not match any file(s) known to git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout branch newgitbranch
+error: pathspec 'branch' did not match any file(s) known to git
+error: pathspec 'newgitbranch' did not match any file(s) known to git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout branch new-git-branch
+error: pathspec 'branch' did not match any file(s) known to git
+error: pathspec 'new-git-branch' did not match any file(s) known to git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git pull
+From https://github.com/kalaipandi/FNB-B-27-GitCommands
+ * [new branch]      new-git-branch -> orgin/new-git-branch
+There is no tracking information for the current branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+If you wish to set tracking information for this branch you can do so with:
+
+    git branch --set-upstream-to=orgin/<branch> main
+
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout branch new-git-branch
+error: pathspec 'branch' did not match any file(s) known to git
+error: pathspec 'new-git-branch' did not match any file(s) known to git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout newgitbranch
+error: pathspec 'newgitbranch' did not match any file(s) known to git
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout new-git-branch
+branch 'new-git-branch' set up to track 'orgin/new-git-branch'.
+Switched to a new branch 'new-git-branch'
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git pull
+Already up to date.
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>git checkout new-git-branch
+Already on 'new-git-branch'
+Your branch is up to date with 'orgin/new-git-branch'.
+
+E:\FNBatch-27 Entri\HTML Day -17gitcommd>
